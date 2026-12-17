@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<StartupServices xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.microsoft.com/2011/01/fabric">
+  <Parameters>
+    <Parameter Name="DroneDeliveryApp.OrderService_PartitionCount" Value="1" />
+    <Parameter Name="DroneDeliveryApp.OrderService_MinReplicaSetSize" Value="3" />
+    <Parameter Name="DroneDeliveryApp.OrderService_TargetReplicaSetSize" Value="3" />
+    <Parameter Name="DroneDeliveryApp.NotificationService_InstanceCount" Value="-1" />
+    <Parameter Name="DroneDeliveryApp.DroneService_PartitionCount" Value="1" />
+    <Parameter Name="DroneDeliveryApp.DroneService_MinReplicaSetSize" Value="3" />
+    <Parameter Name="DroneDeliveryApp.DroneService_TargetReplicaSetSize" Value="3" />
+    <Parameter Name="DroneDeliveryApp.DeliveryOrchestrator_PartitionCount" Value="1" />
+    <Parameter Name="DroneDeliveryApp.DeliveryOrchestrator_MinReplicaSetSize" Value="3" />
+    <Parameter Name="DroneDeliveryApp.DeliveryOrchestrator_TargetReplicaSetSize" Value="3" />
+    <Parameter Name="DroneDeliveryApp.AssistantService_InstanceCount" Value="-1" />
+    <Parameter Name="DroneDeliveryApp.AirspaceService_PartitionCount" Value="1" />
+    <Parameter Name="DroneDeliveryApp.AirspaceService_MinReplicaSetSize" Value="3" />
+    <Parameter Name="DroneDeliveryApp.AirspaceService_TargetReplicaSetSize" Value="3" />
+    <Parameter Name="DroneDeliveryApp.DroneDeliveryApp_InstanceCount" Value="-1" />
+  </Parameters>
+</StartupServices>

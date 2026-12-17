@@ -1,0 +1,340 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "DroneDeliveryApp.Common/1.0.0": {
+        "dependencies": {
+          "Microsoft.ServiceFabric.Services.Remoting": "8.8.121"
+        },
+        "runtime": {
+          "DroneDeliveryApp.Common.dll": {}
+        }
+      },
+      "Microsoft.ServiceFabric/11.8.121": {
+        "dependencies": {
+          "System.Memory": "4.5.5"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.ServiceFabric.Preview.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.8.121.1"
+          },
+          "lib/netstandard2.0/StartupServicesModel.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.8.121.1"
+          },
+          "lib/netstandard2.0/System.Fabric.Management.ServiceModel.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.8.121.1"
+          },
+          "lib/netstandard2.0/System.Fabric.Strings.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.8.121.1"
+          },
+          "lib/netstandard2.0/System.Fabric.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.8.121.1"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/linux/lib/netstandard2.0/Microsoft.ServiceFabric.Preview.dll": {
+            "rid": "linux",
+            "assetType": "runtime",
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.8.121.1"
+          },
+          "runtimes/linux/lib/netstandard2.0/StartupServicesModel.dll": {
+            "rid": "linux",
+            "assetType": "runtime",
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.8.121.1"
+          },
+          "runtimes/linux/lib/netstandard2.0/System.Fabric.Management.ServiceModel.dll": {
+            "rid": "linux",
+            "assetType": "runtime",
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.8.121.1"
+          },
+          "runtimes/linux/lib/netstandard2.0/System.Fabric.McgInterop.dll": {
+            "rid": "linux",
+            "assetType": "runtime",
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux/lib/netstandard2.0/System.Fabric.Strings.dll": {
+            "rid": "linux",
+            "assetType": "runtime",
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.8.121.1"
+          },
+          "runtimes/linux/lib/netstandard2.0/System.Fabric.dll": {
+            "rid": "linux",
+            "assetType": "runtime",
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.8.121.1"
+          },
+          "runtimes/linux/lib/netstandard2.0/System.Private.CompilerServices.ICastable.dll": {
+            "rid": "linux",
+            "assetType": "runtime",
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.6.25405.0"
+          },
+          "runtimes/linux/lib/netstandard2.0/System.Private.Interop.dll": {
+            "rid": "linux",
+            "assetType": "runtime",
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "Microsoft.ServiceFabric.Data/8.8.121": {
+        "dependencies": {
+          "Microsoft.ServiceFabric": "11.8.121",
+          "Microsoft.ServiceFabric.Data.Extensions": "8.8.121",
+          "Microsoft.ServiceFabric.Data.Interfaces": "8.8.121"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.ServiceFabric.Data.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.8.121.1"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/linux/lib/netstandard2.0/Microsoft.ServiceFabric.Data.dll": {
+            "rid": "linux",
+            "assetType": "runtime",
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.8.121.1"
+          }
+        }
+      },
+      "Microsoft.ServiceFabric.Data.Extensions/8.8.121": {
+        "dependencies": {
+          "Microsoft.ServiceFabric": "11.8.121",
+          "Microsoft.ServiceFabric.Data.Interfaces": "8.8.121"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.ServiceFabric.Data.Extensions.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.8.121.1"
+          },
+          "lib/netstandard2.0/Microsoft.ServiceFabric.ReliableCollection.Interop.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.8.121.1"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/linux/lib/netstandard2.0/Microsoft.ServiceFabric.Data.Extensions.dll": {
+            "rid": "linux",
+            "assetType": "runtime",
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.8.121.1"
+          },
+          "runtimes/linux/lib/netstandard2.0/Microsoft.ServiceFabric.ReliableCollection.Interop.dll": {
+            "rid": "linux",
+            "assetType": "runtime",
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.8.121.1"
+          }
+        }
+      },
+      "Microsoft.ServiceFabric.Data.Interfaces/8.8.121": {
+        "dependencies": {
+          "Microsoft.ServiceFabric": "11.8.121"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.ServiceFabric.Data.Interfaces.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "11.8.121.1"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/linux/lib/netstandard2.0/Microsoft.ServiceFabric.Data.Interfaces.dll": {
+            "rid": "linux",
+            "assetType": "runtime",
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "11.8.121.1"
+          }
+        }
+      },
+      "Microsoft.ServiceFabric.Diagnostics.Internal/8.8.121": {
+        "dependencies": {
+          "Microsoft.ServiceFabric": "11.8.121"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.ServiceFabric.Diagnostics.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.8.121.1"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/linux/lib/netstandard2.0/Microsoft.ServiceFabric.Diagnostics.McgInterop.dll": {
+            "rid": "linux",
+            "assetType": "runtime",
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux/lib/netstandard2.0/Microsoft.ServiceFabric.Diagnostics.dll": {
+            "rid": "linux",
+            "assetType": "runtime",
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.8.121.1"
+          }
+        }
+      },
+      "Microsoft.ServiceFabric.FabricTransport.Internal/8.8.121": {
+        "dependencies": {
+          "Microsoft.ServiceFabric": "11.8.121"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.ServiceFabric.FabricTransport.V2.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.8.121.1"
+          },
+          "lib/netstandard2.0/Microsoft.ServiceFabric.FabricTransport.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.8.121.1"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/linux/lib/netstandard2.0/Microsoft.ServiceFabric.FabricTransport.McgInterop.dll": {
+            "rid": "linux",
+            "assetType": "runtime",
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux/lib/netstandard2.0/Microsoft.ServiceFabric.FabricTransport.V2.McgInterop.dll": {
+            "rid": "linux",
+            "assetType": "runtime",
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux/lib/netstandard2.0/Microsoft.ServiceFabric.FabricTransport.V2.dll": {
+            "rid": "linux",
+            "assetType": "runtime",
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.8.121.1"
+          },
+          "runtimes/linux/lib/netstandard2.0/Microsoft.ServiceFabric.FabricTransport.dll": {
+            "rid": "linux",
+            "assetType": "runtime",
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.8.121.1"
+          },
+          "runtimes/linux/lib/netstandard2.0/System.Private.CompilerServices.ICastable.dll": {
+            "rid": "linux",
+            "assetType": "runtime",
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.6.25405.0"
+          },
+          "runtimes/linux/lib/netstandard2.0/System.Private.Interop.dll": {
+            "rid": "linux",
+            "assetType": "runtime",
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "Microsoft.ServiceFabric.Services/8.8.121": {
+        "dependencies": {
+          "Microsoft.ServiceFabric.Data": "8.8.121",
+          "Microsoft.ServiceFabric.Diagnostics.Internal": "8.8.121"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.ServiceFabric.Services.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "8.1.0.0"
+          }
+        }
+      },
+      "Microsoft.ServiceFabric.Services.Remoting/8.8.121": {
+        "dependencies": {
+          "Microsoft.ServiceFabric.Diagnostics.Internal": "8.8.121",
+          "Microsoft.ServiceFabric.FabricTransport.Internal": "8.8.121",
+          "Microsoft.ServiceFabric.Services": "8.8.121"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.ServiceFabric.Services.Remoting.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "8.1.0.0"
+          }
+        }
+      },
+      "System.Memory/4.5.5": {}
+    }
+  },
+  "libraries": {
+    "DroneDeliveryApp.Common/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.ServiceFabric/11.8.121": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-erGNWGHWWXURWuP8cXTUXrUL+Pw28NKcnA2KjeBCgWojcQwzQFCZ2xtJPpcVgMRNyBAwIbcYGJl4JoqMfUv9Iw==",
+      "path": "microsoft.servicefabric/11.8.121",
+      "hashPath": "microsoft.servicefabric.11.8.121.nupkg.sha512"
+    },
+    "Microsoft.ServiceFabric.Data/8.8.121": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-wjiVRe2PUe4SurxrP8azIIkWyUFb7NH1ukK+0Fm0l5rYBSI9BTWWP4FXO0Xndz5+wQrzG6zoGwXYcYbhXN7JQg==",
+      "path": "microsoft.servicefabric.data/8.8.121",
+      "hashPath": "microsoft.servicefabric.data.8.8.121.nupkg.sha512"
+    },
+    "Microsoft.ServiceFabric.Data.Extensions/8.8.121": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Bay7zg7j1kuR7A/JMetAKoPM08W+Xn2OK4cwi7nQVj6Qi3Jb5UbcvF2cK6qDHXquD7nNCycCFiJ/LcWFoXu4+w==",
+      "path": "microsoft.servicefabric.data.extensions/8.8.121",
+      "hashPath": "microsoft.servicefabric.data.extensions.8.8.121.nupkg.sha512"
+    },
+    "Microsoft.ServiceFabric.Data.Interfaces/8.8.121": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-vQ2MAunOEA2ceeuu5cwGRfqeBtqew8C9SYRmKWgDVE/a6Gw8a837GXiw1bLtltI2ETSOu2bLVPq6+b2PK/CkTg==",
+      "path": "microsoft.servicefabric.data.interfaces/8.8.121",
+      "hashPath": "microsoft.servicefabric.data.interfaces.8.8.121.nupkg.sha512"
+    },
+    "Microsoft.ServiceFabric.Diagnostics.Internal/8.8.121": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-AyZFac1K5sQ75YeAJmtkVmZz0ZF7mXknJtWPHQCBvzUrIz1CklhLqvA9ETFrfRaVdJALt/P0yVA6iIZIrQw7Ng==",
+      "path": "microsoft.servicefabric.diagnostics.internal/8.8.121",
+      "hashPath": "microsoft.servicefabric.diagnostics.internal.8.8.121.nupkg.sha512"
+    },
+    "Microsoft.ServiceFabric.FabricTransport.Internal/8.8.121": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Mf9SikOCqNXeFhd4pBKubtUflUAyQla/mrKyvHtZd169wM8Dp0e2vnEdNU5ePa2G+Q//DY9LzH08Vp2BGntkkw==",
+      "path": "microsoft.servicefabric.fabrictransport.internal/8.8.121",
+      "hashPath": "microsoft.servicefabric.fabrictransport.internal.8.8.121.nupkg.sha512"
+    },
+    "Microsoft.ServiceFabric.Services/8.8.121": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-HtzSTTbowO0+k9QLcd0yqOUM5ynCCkTZAP4bHk9GRBlLZM2L7PSMJbp2gJ8X4uw4obEknPvQD8AchL60S2AAQQ==",
+      "path": "microsoft.servicefabric.services/8.8.121",
+      "hashPath": "microsoft.servicefabric.services.8.8.121.nupkg.sha512"
+    },
+    "Microsoft.ServiceFabric.Services.Remoting/8.8.121": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-EGsxKHg4gc6f0O2LWhV5Vm0X2HWQZ1PZawYjO6QBX8Wd01FKqopf8Mf7iZNmSCxwmI72TmZEhKxz7v+ady87fg==",
+      "path": "microsoft.servicefabric.services.remoting/8.8.121",
+      "hashPath": "microsoft.servicefabric.services.remoting.8.8.121.nupkg.sha512"
+    },
+    "System.Memory/4.5.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-XIWiDvKPXaTveaB7HVganDlOCRoj03l+jrwNvcge/t8vhGYKvqV+dMv6G4SAX2NoNmN0wZfVPTAlFwZcZvVOUw==",
+      "path": "system.memory/4.5.5",
+      "hashPath": "system.memory.4.5.5.nupkg.sha512"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.Common\obj\Debug\net9.0\DroneDeliveryApp.Common.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.Common\obj\Debug\net9.0\DroneDeliveryApp.Common.AssemblyInfoInputs.cache
+C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.Common\obj\Debug\net9.0\DroneDeliveryApp.Common.AssemblyInfo.cs
+C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.Common\obj\Debug\net9.0\DroneDeliveryApp.Common.csproj.CoreCompileInputs.cache
+C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.Common\bin\Debug\net9.0\DroneDeliveryApp.Common.deps.json
+C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.Common\bin\Debug\net9.0\DroneDeliveryApp.Common.dll
+C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.Common\bin\Debug\net9.0\DroneDeliveryApp.Common.pdb
+C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.Common\obj\Debug\net9.0\DroneDeliveryApp.Common.csproj.AssemblyReference.cache
+C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.Common\obj\Debug\net9.0\DroneDeliveryApp.Common.dll
+C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.Common\obj\Debug\net9.0\refint\DroneDeliveryApp.Common.dll
+C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.Common\obj\Debug\net9.0\DroneDeliveryApp.Common.pdb
+C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.Common\obj\Debug\net9.0\ref\DroneDeliveryApp.Common.dll

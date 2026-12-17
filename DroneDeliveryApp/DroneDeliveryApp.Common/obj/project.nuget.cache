@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "dgSpecHash": "pvnzmEjwthQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\SRDJAN\\.nuget\\packages\\microsoft.servicefabric\\11.8.121\\microsoft.servicefabric.11.8.121.nupkg.sha512",
+    "C:\\Users\\SRDJAN\\.nuget\\packages\\microsoft.servicefabric.data\\8.8.121\\microsoft.servicefabric.data.8.8.121.nupkg.sha512",
+    "C:\\Users\\SRDJAN\\.nuget\\packages\\microsoft.servicefabric.data.extensions\\8.8.121\\microsoft.servicefabric.data.extensions.8.8.121.nupkg.sha512",
+    "C:\\Users\\SRDJAN\\.nuget\\packages\\microsoft.servicefabric.data.interfaces\\8.8.121\\microsoft.servicefabric.data.interfaces.8.8.121.nupkg.sha512",
+    "C:\\Users\\SRDJAN\\.nuget\\packages\\microsoft.servicefabric.diagnostics.internal\\8.8.121\\microsoft.servicefabric.diagnostics.internal.8.8.121.nupkg.sha512",
+    "C:\\Users\\SRDJAN\\.nuget\\packages\\microsoft.servicefabric.fabrictransport.internal\\8.8.121\\microsoft.servicefabric.fabrictransport.internal.8.8.121.nupkg.sha512",
+    "C:\\Users\\SRDJAN\\.nuget\\packages\\microsoft.servicefabric.services\\8.8.121\\microsoft.servicefabric.services.8.8.121.nupkg.sha512",
+    "C:\\Users\\SRDJAN\\.nuget\\packages\\microsoft.servicefabric.services.remoting\\8.8.121\\microsoft.servicefabric.services.remoting.8.8.121.nupkg.sha512",
+    "C:\\Users\\SRDJAN\\.nuget\\packages\\system.memory\\4.5.5\\system.memory.4.5.5.nupkg.sha512"
+  ],
+  "logs": []
+}

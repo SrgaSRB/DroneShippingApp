@@ -1,0 +1,30 @@
+﻿using DroneDeliveryApp.Common.Help;
+using DroneDeliveryApp.Common.Models;
+using DroneDeliveryApp.Common.Models.Enums;
+using System;
+using System.Collections.Generic;
+
+namespace DroneDeliveryApp.Common.Helpers
+{
+    public static class RouteHelper
+    {
+
+
+        public static List<Coordinate> BuildRoute(Coordinate c)
+        {
+            List<Coordinate> path = new List<Coordinate>();
+
+            var baseCoordinate = CoordinateHelper.GetBaseCoordinate(CoordinateHelper.GetZoneId(c));
+
+            int pathLength = CoordinateHelper.GetManhattanDistance(baseCoordinate, c);
+
+            bool goUp = baseCoordinate.Y < c.Y;
+            bool goRight = baseCoordinate.X < c.X;
+
+            for(int i = 0; i < pathLength; i++)
+            {
+
+            }
+        }
+    }
+}
