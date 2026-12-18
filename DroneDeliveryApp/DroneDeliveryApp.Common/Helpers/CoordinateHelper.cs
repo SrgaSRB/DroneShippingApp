@@ -33,13 +33,13 @@ namespace DroneDeliveryApp.Common.Help
 
         public static Coordinate GetBaseCoordinate(ZoneId zoneId)
         {
-            return Convert.ToInt32(zoneId) switch
+            return zoneId switch
             {
-                1 => CreateCoordinate(2, 2),
-                2 => CreateCoordinate(7, 2),
-                3 => CreateCoordinate(2, 7),
-                4 => CreateCoordinate(7, 7),
-                _ => throw new ArgumentOutOfRangeException(nameof(zoneId), "Unknown zone.")
+                ZoneId.Zone1 => CreateCoordinate(2, 2),
+                ZoneId.Zone2 => CreateCoordinate(7, 2),
+                ZoneId.Zone3 => CreateCoordinate(2, 7),
+                ZoneId.Zone4 => CreateCoordinate(7, 7),
+                _ => throw new ArgumentOutOfRangeException(nameof(zoneId))
             };
         }
 

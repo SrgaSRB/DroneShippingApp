@@ -6,4 +6,10 @@
     <Parameter Name="MyParameter" Value="Value1" />
   </Section>
   -->
+
+	<Section Name="AssistantSettings">
+		<Parameter Name="MaxLlmCalls" Value="5" />
+		<Parameter Name="LlmTimeoutSeconds" Value="30" />
+	</Section>
+
 </Settings>

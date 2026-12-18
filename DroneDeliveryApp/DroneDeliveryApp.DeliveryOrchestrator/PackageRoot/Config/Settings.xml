@@ -13,4 +13,11 @@
     <Parameter Name="MyParameter" Value="Value1" />
   </Section>
   -->
+
+	<Section Name="DeliverySettings">
+		<Parameter Name="SlotDurationSeconds" Value="60" />
+		<Parameter Name="TestMode" Value="false" />
+	</Section>
+	
+	
 </Settings>

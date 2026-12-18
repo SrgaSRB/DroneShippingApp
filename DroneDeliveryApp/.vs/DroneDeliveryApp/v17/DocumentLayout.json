@@ -3,20 +3,68 @@
   "WorkspaceRootPath": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|c:\\users\\srdjan\\desktop\\projects\\dronshipping\\dronedeliveryapp\\dronedeliveryapp.common\\helpers\\routehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|solutionrelative:dronedeliveryapp.common\\helpers\\routehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|c:\\users\\srdjan\\desktop\\projects\\dronshipping\\dronedeliveryapp\\dronedeliveryapp.common\\helpers\\partitionkeyhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|solutionrelative:dronedeliveryapp.common\\helpers\\partitionkeyhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|c:\\users\\srdjan\\desktop\\projects\\dronshipping\\dronedeliveryapp\\dronedeliveryapp.common\\models\\routesegment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|solutionrelative:dronedeliveryapp.common\\models\\routesegment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|c:\\users\\srdjan\\desktop\\projects\\dronshipping\\dronedeliveryapp\\dronedeliveryapp.common\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|solutionrelative:dronedeliveryapp.common\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|c:\\users\\srdjan\\desktop\\projects\\dronshipping\\dronedeliveryapp\\dronedeliveryapp.common\\models\\flightplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|solutionrelative:dronedeliveryapp.common\\models\\flightplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|c:\\users\\srdjan\\desktop\\projects\\dronshipping\\dronedeliveryapp\\dronedeliveryapp.common\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|solutionrelative:dronedeliveryapp.common\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|c:\\users\\srdjan\\desktop\\projects\\dronshipping\\dronedeliveryapp\\dronedeliveryapp.common\\helpers\\slothelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|solutionrelative:dronedeliveryapp.common\\helpers\\slothelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|c:\\users\\srdjan\\desktop\\projects\\dronshipping\\dronedeliveryapp\\dronedeliveryapp.common\\helpers\\routehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|solutionrelative:dronedeliveryapp.common\\helpers\\routehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|c:\\users\\srdjan\\desktop\\projects\\dronshipping\\dronedeliveryapp\\dronedeliveryapp.common\\helpers\\pricehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|solutionrelative:dronedeliveryapp.common\\helpers\\pricehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|c:\\users\\srdjan\\desktop\\projects\\dronshipping\\dronedeliveryapp\\dronedeliveryapp.common\\helpers\\coordinatehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|solutionrelative:dronedeliveryapp.common\\helpers\\coordinatehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|c:\\users\\srdjan\\desktop\\projects\\dronshipping\\dronedeliveryapp\\dronedeliveryapp.common\\helpers\\configurationhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|solutionrelative:dronedeliveryapp.common\\helpers\\configurationhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14C0A467-CB5B-4FF6-8810-02EC0D0E038C}|DroneDeliveryApp\\DroneDeliveryApp.sfproj|c:\\users\\srdjan\\desktop\\projects\\dronshipping\\dronedeliveryapp\\dronedeliveryapp\\applicationparameters\\local.5node.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{14C0A467-CB5B-4FF6-8810-02EC0D0E038C}|DroneDeliveryApp\\DroneDeliveryApp.sfproj|solutionrelative:dronedeliveryapp\\applicationparameters\\local.5node.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14C0A467-CB5B-4FF6-8810-02EC0D0E038C}|DroneDeliveryApp\\DroneDeliveryApp.sfproj|c:\\users\\srdjan\\desktop\\projects\\dronshipping\\dronedeliveryapp\\dronedeliveryapp\\applicationpackageroot\\applicationmanifest.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{14C0A467-CB5B-4FF6-8810-02EC0D0E038C}|DroneDeliveryApp\\DroneDeliveryApp.sfproj|solutionrelative:dronedeliveryapp\\applicationpackageroot\\applicationmanifest.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69ECBD80-6C63-4682-9DFA-C339E93C75B3}|DroneDeliveryApp.AssistantService\\DroneDeliveryApp.AssistantService.csproj|c:\\users\\srdjan\\desktop\\projects\\dronshipping\\dronedeliveryapp\\dronedeliveryapp.assistantservice\\packageroot\\config\\settings.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{69ECBD80-6C63-4682-9DFA-C339E93C75B3}|DroneDeliveryApp.AssistantService\\DroneDeliveryApp.AssistantService.csproj|solutionrelative:dronedeliveryapp.assistantservice\\packageroot\\config\\settings.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70DAB6D4-BBAB-4B66-BFD8-A5573F720600}|DroneDeliveryApp.DeliveryOrchestrator\\DroneDeliveryApp.DeliveryOrchestrator.csproj|c:\\users\\srdjan\\desktop\\projects\\dronshipping\\dronedeliveryapp\\dronedeliveryapp.deliveryorchestrator\\packageroot\\config\\settings.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{70DAB6D4-BBAB-4B66-BFD8-A5573F720600}|DroneDeliveryApp.DeliveryOrchestrator\\DroneDeliveryApp.DeliveryOrchestrator.csproj|solutionrelative:dronedeliveryapp.deliveryorchestrator\\packageroot\\config\\settings.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C3C7E18-4BEB-4156-968E-0020A7E3CE5D}|DroneDeliveryApp.AirspaceService\\DroneDeliveryApp.AirspaceService.csproj|c:\\users\\srdjan\\desktop\\projects\\dronshipping\\dronedeliveryapp\\dronedeliveryapp.airspaceservice\\packageroot\\config\\settings.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{4C3C7E18-4BEB-4156-968E-0020A7E3CE5D}|DroneDeliveryApp.AirspaceService\\DroneDeliveryApp.AirspaceService.csproj|solutionrelative:dronedeliveryapp.airspaceservice\\packageroot\\config\\settings.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CE342F2-BBF8-4982-A851-F6360CFE6075}|DroneDeliveryApp.DroneService\\DroneDeliveryApp.DroneService.csproj|c:\\users\\srdjan\\desktop\\projects\\dronshipping\\dronedeliveryapp\\dronedeliveryapp.droneservice\\packageroot\\config\\settings.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{8CE342F2-BBF8-4982-A851-F6360CFE6075}|DroneDeliveryApp.DroneService\\DroneDeliveryApp.DroneService.csproj|solutionrelative:dronedeliveryapp.droneservice\\packageroot\\config\\settings.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|c:\\users\\srdjan\\desktop\\projects\\dronshipping\\dronedeliveryapp\\dronedeliveryapp.common\\consts\\worldconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|solutionrelative:dronedeliveryapp.common\\consts\\worldconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|c:\\users\\srdjan\\desktop\\projects\\dronshipping\\dronedeliveryapp\\dronedeliveryapp.common\\models\\routesegment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|solutionrelative:dronedeliveryapp.common\\models\\routesegment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|c:\\users\\srdjan\\desktop\\projects\\dronshipping\\dronedeliveryapp\\dronedeliveryapp.common\\models\\coordinate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -27,16 +75,8 @@
       "RelativeMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|solutionrelative:dronedeliveryapp.common\\models\\enums\\dronestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|c:\\users\\srdjan\\desktop\\projects\\dronshipping\\dronedeliveryapp\\dronedeliveryapp.common\\helpers\\coordinatehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|solutionrelative:dronedeliveryapp.common\\helpers\\coordinatehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|c:\\users\\srdjan\\desktop\\projects\\dronshipping\\dronedeliveryapp\\dronedeliveryapp.common\\models\\enums\\zoneid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|solutionrelative:dronedeliveryapp.common\\models\\enums\\zoneid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|c:\\users\\srdjan\\desktop\\projects\\dronshipping\\dronedeliveryapp\\dronedeliveryapp.common\\helpers\\partitionkeyhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC34CBA7-774A-440D-B280-BA5B5EB70471}|DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj|solutionrelative:dronedeliveryapp.common\\helpers\\partitionkeyhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{14C0A467-CB5B-4FF6-8810-02EC0D0E038C}|DroneDeliveryApp\\DroneDeliveryApp.sfproj|c:\\users\\srdjan\\desktop\\projects\\dronshipping\\dronedeliveryapp\\dronedeliveryapp\\startupservices.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
@@ -50,8 +90,34 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 7,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ConfigurationHelper.cs",
+              "DocumentMoniker": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Helpers\\ConfigurationHelper.cs",
+              "RelativeDocumentMoniker": "DroneDeliveryApp.Common\\Helpers\\ConfigurationHelper.cs",
+              "ToolTip": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Helpers\\ConfigurationHelper.cs",
+              "RelativeToolTip": "DroneDeliveryApp.Common\\Helpers\\ConfigurationHelper.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T16:31:49.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Local.5Node.xml",
+              "DocumentMoniker": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp\\ApplicationParameters\\Local.5Node.xml",
+              "RelativeDocumentMoniker": "DroneDeliveryApp\\ApplicationParameters\\Local.5Node.xml",
+              "ToolTip": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp\\ApplicationParameters\\Local.5Node.xml",
+              "RelativeToolTip": "DroneDeliveryApp\\ApplicationParameters\\Local.5Node.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-12-17T16:30:34.67Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
@@ -62,106 +128,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Order.cs",
-              "DocumentMoniker": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Models\\Order.cs",
-              "RelativeDocumentMoniker": "DroneDeliveryApp.Common\\Models\\Order.cs",
-              "ToolTip": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Models\\Order.cs",
-              "RelativeToolTip": "DroneDeliveryApp.Common\\Models\\Order.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T01:52:11.975Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "DroneStatus.cs",
-              "DocumentMoniker": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Models\\Enums\\DroneStatus.cs",
-              "RelativeDocumentMoniker": "DroneDeliveryApp.Common\\Models\\Enums\\DroneStatus.cs",
-              "ToolTip": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Models\\Enums\\DroneStatus.cs",
-              "RelativeToolTip": "DroneDeliveryApp.Common\\Models\\Enums\\DroneStatus.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T01:51:30.673Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "RouteHelper.cs",
               "DocumentMoniker": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Helpers\\RouteHelper.cs",
               "RelativeDocumentMoniker": "DroneDeliveryApp.Common\\Helpers\\RouteHelper.cs",
               "ToolTip": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Helpers\\RouteHelper.cs",
               "RelativeToolTip": "DroneDeliveryApp.Common\\Helpers\\RouteHelper.cs",
-              "ViewState": "AgIAADUAAAAAAAAAAAAQwEcAAAAsAAAAAAAAAA==",
+              "ViewState": "AgIAADYAAAAAAAAAAAAowFkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-08T21:38:39.93Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "FlightPlan.cs",
-              "DocumentMoniker": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Models\\FlightPlan.cs",
-              "RelativeDocumentMoniker": "DroneDeliveryApp.Common\\Models\\FlightPlan.cs",
-              "ToolTip": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Models\\FlightPlan.cs",
-              "RelativeToolTip": "DroneDeliveryApp.Common\\Models\\FlightPlan.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T21:26:19.135Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "RouteSegment.cs",
-              "DocumentMoniker": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Models\\RouteSegment.cs",
-              "RelativeDocumentMoniker": "DroneDeliveryApp.Common\\Models\\RouteSegment.cs",
-              "ToolTip": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Models\\RouteSegment.cs",
-              "RelativeToolTip": "DroneDeliveryApp.Common\\Models\\RouteSegment.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T21:25:25.405Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "ZoneId.cs",
-              "DocumentMoniker": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Models\\Enums\\ZoneId.cs",
-              "RelativeDocumentMoniker": "DroneDeliveryApp.Common\\Models\\Enums\\ZoneId.cs",
-              "ToolTip": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Models\\Enums\\ZoneId.cs",
-              "RelativeToolTip": "DroneDeliveryApp.Common\\Models\\Enums\\ZoneId.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T21:24:49.704Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Coordinate.cs",
-              "DocumentMoniker": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Models\\Coordinate.cs",
-              "RelativeDocumentMoniker": "DroneDeliveryApp.Common\\Models\\Coordinate.cs",
-              "ToolTip": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Models\\Coordinate.cs",
-              "RelativeToolTip": "DroneDeliveryApp.Common\\Models\\Coordinate.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T21:24:19.408Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "PartitionKeyHelper.cs",
-              "DocumentMoniker": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Helpers\\PartitionKeyHelper.cs",
-              "RelativeDocumentMoniker": "DroneDeliveryApp.Common\\Helpers\\PartitionKeyHelper.cs",
-              "ToolTip": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Helpers\\PartitionKeyHelper.cs",
-              "RelativeToolTip": "DroneDeliveryApp.Common\\Helpers\\PartitionKeyHelper.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T17:31:51.935Z",
               "EditorCaption": ""
             },
             {
@@ -172,14 +147,207 @@
               "RelativeDocumentMoniker": "DroneDeliveryApp.Common\\Helpers\\CoordinateHelper.cs",
               "ToolTip": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Helpers\\CoordinateHelper.cs",
               "RelativeToolTip": "DroneDeliveryApp.Common\\Helpers\\CoordinateHelper.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAA1wA8AAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA1wCMAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-08T17:31:18.3Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PriceHelper.cs",
+              "DocumentMoniker": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Helpers\\PriceHelper.cs",
+              "RelativeDocumentMoniker": "DroneDeliveryApp.Common\\Helpers\\PriceHelper.cs",
+              "ToolTip": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Helpers\\PriceHelper.cs",
+              "RelativeToolTip": "DroneDeliveryApp.Common\\Helpers\\PriceHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T16:17:30.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PartitionKeyHelper.cs",
+              "DocumentMoniker": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Helpers\\PartitionKeyHelper.cs",
+              "RelativeDocumentMoniker": "DroneDeliveryApp.Common\\Helpers\\PartitionKeyHelper.cs",
+              "ToolTip": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Helpers\\PartitionKeyHelper.cs",
+              "RelativeToolTip": "DroneDeliveryApp.Common\\Helpers\\PartitionKeyHelper.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwDkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T17:31:51.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SlotHelper.cs",
+              "DocumentMoniker": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Helpers\\SlotHelper.cs",
+              "RelativeDocumentMoniker": "DroneDeliveryApp.Common\\Helpers\\SlotHelper.cs",
+              "ToolTip": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Helpers\\SlotHelper.cs",
+              "RelativeToolTip": "DroneDeliveryApp.Common\\Helpers\\SlotHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T16:08:03.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "DroneDeliveryApp.Common\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Models\\Order.cs",
+              "RelativeToolTip": "DroneDeliveryApp.Common\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T01:52:11.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FlightPlan.cs",
+              "DocumentMoniker": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Models\\FlightPlan.cs",
+              "RelativeDocumentMoniker": "DroneDeliveryApp.Common\\Models\\FlightPlan.cs",
+              "ToolTip": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Models\\FlightPlan.cs",
+              "RelativeToolTip": "DroneDeliveryApp.Common\\Models\\FlightPlan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T21:26:19.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 9,
+              "Title": "ApplicationManifest.xml",
+              "DocumentMoniker": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp\\ApplicationPackageRoot\\ApplicationManifest.xml",
+              "RelativeDocumentMoniker": "DroneDeliveryApp\\ApplicationPackageRoot\\ApplicationManifest.xml",
+              "ToolTip": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp\\ApplicationPackageRoot\\ApplicationManifest.xml",
+              "RelativeToolTip": "DroneDeliveryApp\\ApplicationPackageRoot\\ApplicationManifest.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-12-17T16:26:58.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Settings.xml",
+              "DocumentMoniker": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.AssistantService\\PackageRoot\\Config\\Settings.xml",
+              "RelativeDocumentMoniker": "DroneDeliveryApp.AssistantService\\PackageRoot\\Config\\Settings.xml",
+              "ToolTip": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.AssistantService\\PackageRoot\\Config\\Settings.xml",
+              "RelativeToolTip": "DroneDeliveryApp.AssistantService\\PackageRoot\\Config\\Settings.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-12-17T16:26:28.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Settings.xml",
+              "DocumentMoniker": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.DeliveryOrchestrator\\PackageRoot\\Config\\Settings.xml",
+              "RelativeDocumentMoniker": "DroneDeliveryApp.DeliveryOrchestrator\\PackageRoot\\Config\\Settings.xml",
+              "ToolTip": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.DeliveryOrchestrator\\PackageRoot\\Config\\Settings.xml",
+              "RelativeToolTip": "DroneDeliveryApp.DeliveryOrchestrator\\PackageRoot\\Config\\Settings.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-12-17T16:26:13.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Settings.xml",
+              "DocumentMoniker": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.AirspaceService\\PackageRoot\\Config\\Settings.xml",
+              "RelativeDocumentMoniker": "DroneDeliveryApp.AirspaceService\\PackageRoot\\Config\\Settings.xml",
+              "ToolTip": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.AirspaceService\\PackageRoot\\Config\\Settings.xml",
+              "RelativeToolTip": "DroneDeliveryApp.AirspaceService\\PackageRoot\\Config\\Settings.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-12-17T16:26:02.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Settings.xml",
+              "DocumentMoniker": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.DroneService\\PackageRoot\\Config\\Settings.xml",
+              "RelativeDocumentMoniker": "DroneDeliveryApp.DroneService\\PackageRoot\\Config\\Settings.xml",
+              "ToolTip": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.DroneService\\PackageRoot\\Config\\Settings.xml",
+              "RelativeToolTip": "DroneDeliveryApp.DroneService\\PackageRoot\\Config\\Settings.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-12-17T16:25:26.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "WorldConstants.cs",
+              "DocumentMoniker": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Consts\\WorldConstants.cs",
+              "RelativeDocumentMoniker": "DroneDeliveryApp.Common\\Consts\\WorldConstants.cs",
+              "ToolTip": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Consts\\WorldConstants.cs",
+              "RelativeToolTip": "DroneDeliveryApp.Common\\Consts\\WorldConstants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T16:19:16.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DroneStatus.cs",
+              "DocumentMoniker": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Models\\Enums\\DroneStatus.cs",
+              "RelativeDocumentMoniker": "DroneDeliveryApp.Common\\Models\\Enums\\DroneStatus.cs",
+              "ToolTip": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Models\\Enums\\DroneStatus.cs",
+              "RelativeToolTip": "DroneDeliveryApp.Common\\Models\\Enums\\DroneStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T01:51:30.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RouteSegment.cs",
+              "DocumentMoniker": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Models\\RouteSegment.cs",
+              "RelativeDocumentMoniker": "DroneDeliveryApp.Common\\Models\\RouteSegment.cs",
+              "ToolTip": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Models\\RouteSegment.cs",
+              "RelativeToolTip": "DroneDeliveryApp.Common\\Models\\RouteSegment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T21:25:25.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ZoneId.cs",
+              "DocumentMoniker": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Models\\Enums\\ZoneId.cs",
+              "RelativeDocumentMoniker": "DroneDeliveryApp.Common\\Models\\Enums\\ZoneId.cs",
+              "ToolTip": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Models\\Enums\\ZoneId.cs",
+              "RelativeToolTip": "DroneDeliveryApp.Common\\Models\\Enums\\ZoneId.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T21:24:49.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Coordinate.cs",
+              "DocumentMoniker": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Models\\Coordinate.cs",
+              "RelativeDocumentMoniker": "DroneDeliveryApp.Common\\Models\\Coordinate.cs",
+              "ToolTip": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\Models\\Coordinate.cs",
+              "RelativeToolTip": "DroneDeliveryApp.Common\\Models\\Coordinate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T21:24:19.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
               "Title": "StartupServices.xml",
               "DocumentMoniker": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp\\StartupServices.xml",
               "RelativeDocumentMoniker": "DroneDeliveryApp\\StartupServices.xml",
@@ -187,8 +355,7 @@
               "RelativeToolTip": "DroneDeliveryApp\\StartupServices.xml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
-              "WhenOpened": "2026-12-08T13:30:57.402Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T13:30:57.402Z"
             }
           ]
         }

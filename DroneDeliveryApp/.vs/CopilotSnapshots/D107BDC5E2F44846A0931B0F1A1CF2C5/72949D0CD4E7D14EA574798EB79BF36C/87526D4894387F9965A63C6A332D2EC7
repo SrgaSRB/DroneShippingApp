@@ -1,0 +1,10 @@
+﻿using System;
+using System;
+
+namespace DroneDeliveryApp.Common.Helpers
+{
+    public static class SlotHelper
+    {
+        public static long GetSlot()
+    }
+}

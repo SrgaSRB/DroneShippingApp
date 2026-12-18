@@ -1,5 +1,8 @@
-﻿using System;
+﻿using DroneDeliveryApp.Common.Models.Enums;
+using Microsoft.ServiceFabric.Services.Client;
+using System;
 using System.Collections.Generic;
+using System.Globalization;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -11,17 +14,47 @@ namespace DroneDeliveryApp.Common.Help
         private const ulong FnvOffset = 14695981039346656037UL;
         private const ulong FnvPrime = 1099511628211UL;
 
+        // TO DO, dodati metode za parcionisanje svakog servisa
 
+        public static ServicePartitionKey GetUserPartitionKey(string userId)
+        {
+            return new ServicePartitionKey(Fnv1a64(userId));
+        }
+
+        public static ServicePartitionKey GetOrderPartitionKey(Guid orderId)
+        {
+            return new ServicePartitionKey(Fnv1a64(orderId.ToString("D")));
+        }
+
+        public static ServicePartitionKey GetSectorPartitionKey(int sectorId)
+        {
+            return new ServicePartitionKey(
+                Fnv1a64(sectorId.ToString(CultureInfo.InvariantCulture)));
+        }
+
+        public static ServicePartitionKey GetDronePartitionKey(ZoneId zoneId)
+        {
+            return new ServicePartitionKey(zoneId.ToString());
+        }
 
         public static long Fnv1a64(string value)
         {
-            ulong hash = FnvOffset;
-            foreach (byte b in Encoding.UTF8.GetBytes(value))
+            if (value == null)
+                throw new ArgumentNullException(nameof(value));
+
+            // Zbog prekoracenja opsega ulong tipa
+            unchecked
             {
-                hash ^= b;
-                hash *= FnvPrime;
+                ulong hash = FnvOffset;
+
+                foreach (byte b in Encoding.UTF8.GetBytes(value))
+                {
+                    hash ^= b;
+                    hash *= FnvPrime;
+                }
+
+                return (long)Mix(hash);
             }
-            return unchecked((long)Mix(hash));   // cijeli Int64 opseg
         }
 
         private static ulong Mix(ulong h)

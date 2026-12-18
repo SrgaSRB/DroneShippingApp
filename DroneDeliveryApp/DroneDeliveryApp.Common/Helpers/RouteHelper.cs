@@ -1,5 +1,4 @@
 ﻿using DroneDeliveryApp.Common.Help;
-using DroneDeliveryApp.Common.Help;
 using DroneDeliveryApp.Common.Models;
 using DroneDeliveryApp.Common.Models.Enums;
 using System;
@@ -40,7 +39,10 @@ namespace DroneDeliveryApp.Common.Helpers
 
         public static List<RouteSegment> BuildRouteSegments(List<Coordinate> route, long departureSlot)
         {
-            ArgumentNullException.ThrowIfNull(route);
+            if (route == null)
+            {
+                throw new ArgumentNullException(nameof(route));
+            }
 
             var segments = new List<RouteSegment>(route.Count);
             for (var i = 0; i < route.Count; i++)
@@ -58,30 +60,33 @@ namespace DroneDeliveryApp.Common.Helpers
             return segments;
         }
 
-        public static FlightPlan BuildFlightPlan(Coordinate destination, long departureSlot, decimal pricePerStep = PricePerStep)
+        public static FlightPlan BuildFlightPlan(Coordinate destination, long departureSlot)
         {
-            if (pricePerStep < 0)
-            {
-                throw new ArgumentOutOfRangeException(nameof(pricePerStep), "Price per step cannot be negative.");
-            }
-
             var zoneId = CoordinateHelper.GetZoneId(destination);
             var baseCoordinate = CoordinateHelper.GetBaseCoordinate(zoneId);
+
             var route = BuildRoute(destination);
             var segments = BuildRouteSegments(route, departureSlot);
-            var deliverySlot = segments[^1].Slot; // ^1 jedan element od kraja
+
+            var deliverySlot = SlotHelper.GetDeliverySlot(departureSlot, route.Count);
 
             return new FlightPlan
             {
                 ZoneId = zoneId,
                 BaseCoordinate = baseCoordinate,
-                Destination = new Coordinate { X = destination.X, Y = destination.Y },
+                Destination = new Coordinate
+                {
+                    X = destination.X,
+                    Y = destination.Y
+                },
                 Segments = segments,
                 DepartureSlot = departureSlot,
                 DeliverySlot = deliverySlot,
-                AvailableFromSlot = checked(deliverySlot + route.Count),
-                Price = route.Count * pricePerStep
+                AvailableFromSlot = SlotHelper.GetAvailableFromSlot(deliverySlot, route.Count),
+                Price = PriceHelper.CalculateDeliveryPrice(route.Count)
             };
         }
+
+
     }
 }

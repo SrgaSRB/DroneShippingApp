@@ -2,6 +2,13 @@
 <ApplicationManifest xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ApplicationTypeName="DroneDeliveryAppType" ApplicationTypeVersion="1.0.0" xmlns="http://schemas.microsoft.com/2011/01/fabric">
   <Parameters>
     <Parameter Name="DroneDeliveryApp.DroneDeliveryApp_ASPNETCORE_ENVIRONMENT" DefaultValue="" />
+
+	  <Parameter Name="SlotDurationSeconds" DefaultValue="60" />
+	  <Parameter Name="DefaultStormDurationSlots" DefaultValue="10" />
+	  <Parameter Name="TestMode" DefaultValue="false" />
+	  <Parameter Name="MaxLlmCalls" DefaultValue="5" />
+	  <Parameter Name="LlmTimeoutSeconds" DefaultValue="30" />
+	  
   </Parameters>
   <!-- Import the ServiceManifest from the ServicePackage. The ServiceManifestName and ServiceManifestVersion 
        should match the Name and Version attributes of the ServiceManifest element defined in the 
@@ -10,26 +17,42 @@
     <ServiceManifestRef ServiceManifestName="DroneDeliveryApp.OrderServicePkg" ServiceManifestVersion="1.0.0" />
     <ConfigOverrides />
   </ServiceManifestImport>
+	
   <ServiceManifestImport>
     <ServiceManifestRef ServiceManifestName="DroneDeliveryApp.NotificationServicePkg" ServiceManifestVersion="1.0.0" />
     <ConfigOverrides />
   </ServiceManifestImport>
+
+	<!--TO DO: Ovo uraditi i za ostale servise-->
   <ServiceManifestImport>
     <ServiceManifestRef ServiceManifestName="DroneDeliveryApp.DroneServicePkg" ServiceManifestVersion="1.0.0" />
-    <ConfigOverrides />
+	  <ConfigOverrides>
+		  <ConfigOverride Name="Config">
+			  <Settings>
+				  <Section Name="DeliverySettings">
+					  <Parameter Name="SlotDurationSeconds"
+								 Value="[SlotDurationSeconds]" />
+				  </Section>
+			  </Settings>
+		  </ConfigOverride>
+	  </ConfigOverrides>
   </ServiceManifestImport>
+	
   <ServiceManifestImport>
     <ServiceManifestRef ServiceManifestName="DroneDeliveryApp.DeliveryOrchestratorPkg" ServiceManifestVersion="1.0.0" />
     <ConfigOverrides />
   </ServiceManifestImport>
+	
   <ServiceManifestImport>
     <ServiceManifestRef ServiceManifestName="DroneDeliveryApp.AssistantServicePkg" ServiceManifestVersion="1.0.0" />
     <ConfigOverrides />
   </ServiceManifestImport>
+	
   <ServiceManifestImport>
     <ServiceManifestRef ServiceManifestName="DroneDeliveryApp.AirspaceServicePkg" ServiceManifestVersion="1.0.0" />
     <ConfigOverrides />
   </ServiceManifestImport>
+	
   <ServiceManifestImport>
     <ServiceManifestRef ServiceManifestName="DroneDeliveryApp.DroneDeliveryAppPkg" ServiceManifestVersion="1.0.0" />
     <ConfigOverrides />
@@ -37,4 +60,5 @@
       <EnvironmentVariable Name="ASPNETCORE_ENVIRONMENT" Value="[DroneDeliveryApp.DroneDeliveryApp_ASPNETCORE_ENVIRONMENT]" />
     </EnvironmentOverrides>
   </ServiceManifestImport>
+	
 </ApplicationManifest>

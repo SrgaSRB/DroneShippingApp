@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace DroneDeliveryApp.Common.Entities
 {
-    internal class Order
+    public class Order
     {
     }
 }
