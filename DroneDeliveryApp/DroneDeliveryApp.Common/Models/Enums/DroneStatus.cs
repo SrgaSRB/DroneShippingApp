@@ -9,7 +9,7 @@ namespace DroneDeliveryApp.Common.Entities.Enums
     public enum DroneStatus
     {
         Available,
-        Assigned,
+        Assigned,   // rezervisan, nije jos poleteo
         Flying,
         Returning
     }

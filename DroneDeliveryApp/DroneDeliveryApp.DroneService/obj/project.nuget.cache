@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "XEP/8cdEb+g=",
+  "dgSpecHash": "5sZnsQahtYk=",
   "success": true,
   "projectFilePath": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.DroneService\\DroneDeliveryApp.DroneService.csproj",
   "expectedPackageFiles": [
@@ -9,7 +9,9 @@
     "C:\\Users\\SRDJAN\\.nuget\\packages\\microsoft.servicefabric.data.extensions\\8.8.121\\microsoft.servicefabric.data.extensions.8.8.121.nupkg.sha512",
     "C:\\Users\\SRDJAN\\.nuget\\packages\\microsoft.servicefabric.data.interfaces\\8.8.121\\microsoft.servicefabric.data.interfaces.8.8.121.nupkg.sha512",
     "C:\\Users\\SRDJAN\\.nuget\\packages\\microsoft.servicefabric.diagnostics.internal\\8.8.121\\microsoft.servicefabric.diagnostics.internal.8.8.121.nupkg.sha512",
+    "C:\\Users\\SRDJAN\\.nuget\\packages\\microsoft.servicefabric.fabrictransport.internal\\8.8.121\\microsoft.servicefabric.fabrictransport.internal.8.8.121.nupkg.sha512",
     "C:\\Users\\SRDJAN\\.nuget\\packages\\microsoft.servicefabric.services\\8.8.121\\microsoft.servicefabric.services.8.8.121.nupkg.sha512",
+    "C:\\Users\\SRDJAN\\.nuget\\packages\\microsoft.servicefabric.services.remoting\\8.8.121\\microsoft.servicefabric.services.remoting.8.8.121.nupkg.sha512",
     "C:\\Users\\SRDJAN\\.nuget\\packages\\system.memory\\4.5.5\\system.memory.4.5.5.nupkg.sha512",
     "C:\\Users\\SRDJAN\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x64\\9.0.17\\microsoft.aspnetcore.app.runtime.win-x64.9.0.17.nupkg.sha512",
     "C:\\Users\\SRDJAN\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x64\\9.0.17\\microsoft.windowsdesktop.app.runtime.win-x64.9.0.17.nupkg.sha512",
