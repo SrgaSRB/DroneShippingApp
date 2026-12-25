@@ -10,3 +10,4 @@ C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.
 C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.Common\obj\Debug\net9.0\refint\DroneDeliveryApp.Common.dll
 C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.Common\obj\Debug\net9.0\DroneDeliveryApp.Common.pdb
 C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.Common\obj\Debug\net9.0\ref\DroneDeliveryApp.Common.dll
+C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.Common\obj\Debug\net9.0\DroneDeliveryApp.Common.sourcelink.json

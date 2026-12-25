@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DroneDeliveryApp.OrderService")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b0272cdd8f00cb8d74997bdf95e1fc384c5a4d9b")]
 [assembly: System.Reflection.AssemblyProductAttribute("DroneDeliveryApp.OrderService")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DroneDeliveryApp.OrderService")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

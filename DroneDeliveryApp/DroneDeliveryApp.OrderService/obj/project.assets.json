@@ -141,6 +141,46 @@
           }
         }
       },
+      "Microsoft.ServiceFabric.FabricTransport.Internal/8.8.121": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.ServiceFabric": "[11.8.121]"
+        },
+        "compile": {
+          "lib/netstandard2.0/Microsoft.ServiceFabric.FabricTransport.V2.dll": {},
+          "lib/netstandard2.0/Microsoft.ServiceFabric.FabricTransport.dll": {}
+        },
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.ServiceFabric.FabricTransport.V2.dll": {},
+          "lib/netstandard2.0/Microsoft.ServiceFabric.FabricTransport.dll": {}
+        },
+        "runtimeTargets": {
+          "runtimes/linux/lib/netstandard2.0/Microsoft.ServiceFabric.FabricTransport.McgInterop.dll": {
+            "assetType": "runtime",
+            "rid": "linux"
+          },
+          "runtimes/linux/lib/netstandard2.0/Microsoft.ServiceFabric.FabricTransport.V2.McgInterop.dll": {
+            "assetType": "runtime",
+            "rid": "linux"
+          },
+          "runtimes/linux/lib/netstandard2.0/Microsoft.ServiceFabric.FabricTransport.V2.dll": {
+            "assetType": "runtime",
+            "rid": "linux"
+          },
+          "runtimes/linux/lib/netstandard2.0/Microsoft.ServiceFabric.FabricTransport.dll": {
+            "assetType": "runtime",
+            "rid": "linux"
+          },
+          "runtimes/linux/lib/netstandard2.0/System.Private.CompilerServices.ICastable.dll": {
+            "assetType": "runtime",
+            "rid": "linux"
+          },
+          "runtimes/linux/lib/netstandard2.0/System.Private.Interop.dll": {
+            "assetType": "runtime",
+            "rid": "linux"
+          }
+        }
+      },
       "Microsoft.ServiceFabric.Services/8.8.121": {
         "type": "package",
         "dependencies": {
@@ -158,6 +198,24 @@
           }
         }
       },
+      "Microsoft.ServiceFabric.Services.Remoting/8.8.121": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.ServiceFabric.Diagnostics.Internal": "[8.8.121]",
+          "Microsoft.ServiceFabric.FabricTransport.Internal": "[8.8.121]",
+          "Microsoft.ServiceFabric.Services": "[8.8.121]"
+        },
+        "compile": {
+          "lib/netstandard2.0/Microsoft.ServiceFabric.Services.Remoting.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.ServiceFabric.Services.Remoting.dll": {
+            "related": ".xml"
+          }
+        }
+      },
       "System.Memory/4.5.5": {
         "type": "package",
         "compile": {
@@ -165,6 +223,19 @@
         },
         "runtime": {
           "lib/netcoreapp2.1/_._": {}
+        }
+      },
+      "DroneDeliveryApp.Common/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "dependencies": {
+          "Microsoft.ServiceFabric.Services.Remoting": "8.8.121"
+        },
+        "compile": {
+          "bin/placeholder/DroneDeliveryApp.Common.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/DroneDeliveryApp.Common.dll": {}
         }
       }
     },
@@ -242,6 +313,20 @@
           "lib/netstandard2.0/Microsoft.ServiceFabric.Diagnostics.dll": {}
         }
       },
+      "Microsoft.ServiceFabric.FabricTransport.Internal/8.8.121": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.ServiceFabric": "[11.8.121]"
+        },
+        "compile": {
+          "lib/netstandard2.0/Microsoft.ServiceFabric.FabricTransport.V2.dll": {},
+          "lib/netstandard2.0/Microsoft.ServiceFabric.FabricTransport.dll": {}
+        },
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.ServiceFabric.FabricTransport.V2.dll": {},
+          "lib/netstandard2.0/Microsoft.ServiceFabric.FabricTransport.dll": {}
+        }
+      },
       "Microsoft.ServiceFabric.Services/8.8.121": {
         "type": "package",
         "dependencies": {
@@ -259,6 +344,24 @@
           }
         }
       },
+      "Microsoft.ServiceFabric.Services.Remoting/8.8.121": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.ServiceFabric.Diagnostics.Internal": "[8.8.121]",
+          "Microsoft.ServiceFabric.FabricTransport.Internal": "[8.8.121]",
+          "Microsoft.ServiceFabric.Services": "[8.8.121]"
+        },
+        "compile": {
+          "lib/netstandard2.0/Microsoft.ServiceFabric.Services.Remoting.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.ServiceFabric.Services.Remoting.dll": {
+            "related": ".xml"
+          }
+        }
+      },
       "System.Memory/4.5.5": {
         "type": "package",
         "compile": {
@@ -266,6 +369,19 @@
         },
         "runtime": {
           "lib/netcoreapp2.1/_._": {}
+        }
+      },
+      "DroneDeliveryApp.Common/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "dependencies": {
+          "Microsoft.ServiceFabric.Services.Remoting": "8.8.121"
+        },
+        "compile": {
+          "bin/placeholder/DroneDeliveryApp.Common.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/DroneDeliveryApp.Common.dll": {}
         }
       }
     }
@@ -383,6 +499,32 @@
         "runtimes/linux/lib/netstandard2.0/Microsoft.ServiceFabric.Diagnostics.dll"
       ]
     },
+    "Microsoft.ServiceFabric.FabricTransport.Internal/8.8.121": {
+      "sha512": "Mf9SikOCqNXeFhd4pBKubtUflUAyQla/mrKyvHtZd169wM8Dp0e2vnEdNU5ePa2G+Q//DY9LzH08Vp2BGntkkw==",
+      "type": "package",
+      "path": "microsoft.servicefabric.fabrictransport.internal/8.8.121",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "docs/readme.md",
+        "eula.txt",
+        "images/icon.png",
+        "lib/net462/Microsoft.ServiceFabric.FabricTransport.V2.dll",
+        "lib/net462/Microsoft.ServiceFabric.FabricTransport.V2.xml",
+        "lib/net462/Microsoft.ServiceFabric.FabricTransport.dll",
+        "lib/net462/Microsoft.ServiceFabric.FabricTransport.xml",
+        "lib/netstandard2.0/Microsoft.ServiceFabric.FabricTransport.V2.dll",
+        "lib/netstandard2.0/Microsoft.ServiceFabric.FabricTransport.dll",
+        "microsoft.servicefabric.fabrictransport.internal.8.8.121.nupkg.sha512",
+        "microsoft.servicefabric.fabrictransport.internal.nuspec",
+        "runtimes/linux/lib/netstandard2.0/Microsoft.ServiceFabric.FabricTransport.McgInterop.dll",
+        "runtimes/linux/lib/netstandard2.0/Microsoft.ServiceFabric.FabricTransport.V2.McgInterop.dll",
+        "runtimes/linux/lib/netstandard2.0/Microsoft.ServiceFabric.FabricTransport.V2.dll",
+        "runtimes/linux/lib/netstandard2.0/Microsoft.ServiceFabric.FabricTransport.dll",
+        "runtimes/linux/lib/netstandard2.0/System.Private.CompilerServices.ICastable.dll",
+        "runtimes/linux/lib/netstandard2.0/System.Private.Interop.dll"
+      ]
+    },
     "Microsoft.ServiceFabric.Services/8.8.121": {
       "sha512": "HtzSTTbowO0+k9QLcd0yqOUM5ynCCkTZAP4bHk9GRBlLZM2L7PSMJbp2gJ8X4uw4obEknPvQD8AchL60S2AAQQ==",
       "type": "package",
@@ -399,6 +541,24 @@
         "lib/netstandard2.0/Microsoft.ServiceFabric.Services.xml",
         "microsoft.servicefabric.services.8.8.121.nupkg.sha512",
         "microsoft.servicefabric.services.nuspec"
+      ]
+    },
+    "Microsoft.ServiceFabric.Services.Remoting/8.8.121": {
+      "sha512": "EGsxKHg4gc6f0O2LWhV5Vm0X2HWQZ1PZawYjO6QBX8Wd01FKqopf8Mf7iZNmSCxwmI72TmZEhKxz7v+ady87fg==",
+      "type": "package",
+      "path": "microsoft.servicefabric.services.remoting/8.8.121",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "docs/readme.md",
+        "eula.txt",
+        "images/icon.png",
+        "lib/net462/Microsoft.ServiceFabric.Services.Remoting.dll",
+        "lib/net462/Microsoft.ServiceFabric.Services.Remoting.xml",
+        "lib/netstandard2.0/Microsoft.ServiceFabric.Services.Remoting.dll",
+        "lib/netstandard2.0/Microsoft.ServiceFabric.Services.Remoting.xml",
+        "microsoft.servicefabric.services.remoting.8.8.121.nupkg.sha512",
+        "microsoft.servicefabric.services.remoting.nuspec"
       ]
     },
     "System.Memory/4.5.5": {
@@ -423,10 +583,16 @@
         "useSharedDesignerContext.txt",
         "version.txt"
       ]
+    },
+    "DroneDeliveryApp.Common/1.0.0": {
+      "type": "project",
+      "path": "../DroneDeliveryApp.Common/DroneDeliveryApp.Common.csproj",
+      "msbuildProject": "../DroneDeliveryApp.Common/DroneDeliveryApp.Common.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net9.0": [
+      "DroneDeliveryApp.Common >= 1.0.0",
       "Microsoft.ServiceFabric.Services >= 8.8.121"
     ]
   },
@@ -462,7 +628,11 @@
       "frameworks": {
         "net9.0": {
           "targetAlias": "net9.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj": {
+              "projectPath": "C:\\Users\\SRDJAN\\Desktop\\Projects\\DronShipping\\DroneDeliveryApp\\DroneDeliveryApp.Common\\DroneDeliveryApp.Common.csproj"
+            }
+          }
         }
       },
       "warningProperties": {

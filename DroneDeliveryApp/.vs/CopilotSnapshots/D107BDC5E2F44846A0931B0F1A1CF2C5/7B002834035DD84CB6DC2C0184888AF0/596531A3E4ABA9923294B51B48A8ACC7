@@ -1,0 +1,28 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace DroneDeliveryApp.Common.Helpers
+{
+    public static class ServiceUriHelper
+    {
+        private const string ApplicationName = "fabric:/DroneDeliveryApp";
+
+        public static readonly Uri OrderService =
+            new Uri($"{ApplicationName}/OrderService");
+
+        public static readonly Uri DroneService =
+            new Uri($"{ApplicationName}/DroneService");
+
+        public static readonly Uri AirspaceService =
+            new Uri($"{ApplicationName}/AirspaceService");
+
+        public static readonly Uri DeliveryOrchestrator =
+            new Uri($"{ApplicationName}/DeliveryOrchestrator");
+
+        public static readonly Uri AssistantService =
+            new Uri($"{ApplicationName}/AssistantService");
+    }
+}

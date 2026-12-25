@@ -6,7 +6,7 @@
     <Parameter Name="DroneDeliveryApp.OrderService_TargetReplicaSetSize" DefaultValue="3" />
     <Parameter Name="DroneDeliveryApp.NotificationService_InstanceCount" DefaultValue="-1" />
     <Parameter Name="DroneDeliveryApp.DroneService_MinReplicaSetSize" DefaultValue="3" />
-    <Parameter Name="DroneDeliveryApp.DroneService_PartitionCount" DefaultValue="4" />
+    <!-- <Parameter Name="DroneDeliveryApp.DroneService_PartitionCount" DefaultValue="4" /> -->
     <Parameter Name="DroneDeliveryApp.DroneService_TargetReplicaSetSize" DefaultValue="3" />
     <Parameter Name="DroneDeliveryApp.DeliveryOrchestrator_MinReplicaSetSize" DefaultValue="3" />
     <Parameter Name="DroneDeliveryApp.DeliveryOrchestrator_PartitionCount" DefaultValue="4" />
@@ -35,7 +35,12 @@
     </Service>
     <Service Name="DroneDeliveryApp.DroneService" ServicePackageActivationMode="ExclusiveProcess">
       <StatefulService ServiceTypeName="DroneDeliveryApp.DroneServiceType" TargetReplicaSetSize="[DroneDeliveryApp.DroneService_TargetReplicaSetSize]" MinReplicaSetSize="[DroneDeliveryApp.DroneService_MinReplicaSetSize]">
-        <UniformInt64Partition PartitionCount="[DroneDeliveryApp.DroneService_PartitionCount]" LowKey="-9223372036854775808" HighKey="9223372036854775807" />
+        <NamedPartition>
+          <Partition Name="Zone1" />
+          <Partition Name="Zone2" />
+          <Partition Name="Zone3" />
+          <Partition Name="Zone4" />
+        </NamedPartition>
       </StatefulService>
     </Service>
     <Service Name="DroneDeliveryApp.DeliveryOrchestrator" ServicePackageActivationMode="ExclusiveProcess">

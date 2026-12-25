@@ -1,0 +1,360 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Fabric;
+using System.Linq;
+using System.Threading;
+using System.Threading.Tasks;
+using DroneDeliveryApp.Common.Entities;
+using DroneDeliveryApp.Common.Help;
+using DroneDeliveryApp.Common.Helpers;
+using DroneDeliveryApp.Common.Models;
+using DroneDeliveryApp.Common.Models.Enums;
+using DroneDeliveryApp.Common.Models.Help;
+using DroneDeliveryApp.Common.Services;
+using Microsoft.ServiceFabric.Data.Collections;
+using Microsoft.ServiceFabric.Services.Communication.Runtime;
+using Microsoft.ServiceFabric.Services.Remoting.Runtime;
+using Microsoft.ServiceFabric.Services.Runtime;
+
+namespace DroneDeliveryApp.OrderService
+{
+    /// <summary>
+    /// An instance of this class is created for each service replica by the Service Fabric runtime.
+    /// </summary>
+    internal sealed class OrderService : StatefulService, IOrderService
+    {
+        private const string AccountsDictionaryName = "Accounts";
+        private const string OrdersDictionaryName = "Orders";
+        private const string PaymentOperationsDictionaryName = "PaymentOperations";
+
+
+        public OrderService(StatefulServiceContext context)
+            : base(context)
+        { }
+
+
+        protected override IEnumerable<ServiceReplicaListener> CreateServiceReplicaListeners()
+        {
+            return this.CreateServiceRemotingReplicaListeners();
+        }
+
+        protected override async Task RunAsync(CancellationToken cancellationToken)
+        {
+
+        }
+
+        public async Task<OperationResult> CreateUserAsync(string userId, int initialBalance)
+        {
+            if(string.IsNullOrWhiteSpace(userId))
+            {
+                throw new ArgumentException("User ID cannot be null or whitespace.", nameof(userId));
+            }
+
+            if(initialBalance < 0)
+            {
+                throw new ArgumentOutOfRangeException(nameof(initialBalance), "Initial balance cannot be negative.");
+            }
+
+            UserAccount newUserAccount = new UserAccount
+            {
+                UserId = userId,
+                Balance = initialBalance,
+                InitialBalance = initialBalance,
+                HeldAmount = 0
+            };
+        
+            using(var tx = StateManager.CreateTransaction())
+            {
+                var accountsDictionary = await GetAccountsDictionaryAsync();
+                var existingAccount = await accountsDictionary.TryGetValueAsync(tx, userId);
+                if(existingAccount.HasValue)
+                {
+                    return new OperationResult
+                    {
+                        Success = false,
+                        Reason = "User already exists."
+                    };
+                }
+                await accountsDictionary.AddAsync(tx, userId, newUserAccount);
+                await tx.CommitAsync();
+            }
+
+            return new OperationResult
+            {
+                Success = true,
+                Reason = "User created successfully."
+            };
+        }
+
+        public async Task<List<UserAccount>> GetAllAccountsAsync()
+        {
+            var accounts = new List<UserAccount>();
+
+            using (var tx = StateManager.CreateTransaction())
+            {
+                var accountsDictionary = await GetAccountsDictionaryAsync();
+                var enumerable = await accountsDictionary.CreateEnumerableAsync(tx);
+
+                using (var enumerator = enumerable.GetAsyncEnumerator())
+                {
+                    while (await enumerator.MoveNextAsync(CancellationToken.None))
+                    {
+                        accounts.Add(enumerator.Current.Value);
+                    }
+                }
+            }
+
+            return accounts;
+        }
+
+        public async Task<UserAccount?> GetUserAccountAsync(string userId)
+        {
+            if(string.IsNullOrWhiteSpace(userId))
+            {
+                throw new ArgumentException("User ID cannot be null or whitespace.", nameof(userId));
+            }
+
+            using(var tx = StateManager.CreateTransaction())
+            {
+                var accountsDictionary = await GetAccountsDictionaryAsync();
+                var accountResult = await accountsDictionary.TryGetValueAsync(tx, userId);
+                if(accountResult.HasValue)
+                {
+                    return accountResult.Value;
+                }
+                else
+                {
+                    return null;
+                }
+            }
+        }
+
+        public async Task<PaymentResult> CreateOrderAndHoldAsync(Guid txId, string userId, Coordinate destination)
+        {
+            CoordinateHelper.IsValidCoordinate(destination);
+
+            using (var tx = StateManager.CreateTransaction())
+            {
+                var accountsDictionary = await GetAccountsDictionaryAsync();
+                var accountResult = await accountsDictionary.TryGetValueAsync(tx, userId, LockMode.Update);
+                if (!accountResult.HasValue)
+                {
+                    return new PaymentResult
+                    {
+                        Success = false,
+                        Reason = "User does not exist."
+                    };
+                }
+
+                var userAccount = accountResult.Value;
+                var orderPrice = PriceHelper.CalculateDeliveryPrice(CoordinateHelper.GetSectorId(destination));
+                if (userAccount.Balance < orderPrice)
+                {
+                    return new PaymentResult
+                    {
+                        Success = false,
+                        Reason = "Insufficient balance."
+                    };
+                }
+
+                // Nisam siguran da li smanjujem sada ili nakon realizacije 
+                userAccount.Balance -= orderPrice;
+                userAccount.HeldAmount += orderPrice;
+                await accountsDictionary.SetAsync(tx, userId, userAccount);
+
+                var ordersDictionary = await GetOrdersDictionaryAsync();
+                var newOrder = new Order
+                {
+                    OrderId = new Guid(),
+                    UserId = userId,
+                    Destination = destination,
+                    Price = orderPrice,
+                    Status = OrderStatus.Created
+                };
+                await ordersDictionary.AddAsync(tx, newOrder.OrderId, newOrder);
+
+                var paymentOperationsDictionary = await GetPaymentOperationsDictionaryAsync();
+
+                if (await paymentOperationsDictionary.ContainsKeyAsync(tx, txId))
+                {
+                    return new PaymentResult
+                    {
+                        Success = false,
+                        Reason = "Transaction ID already exists."
+                    };
+                }
+
+                var paymentOperation = new PaymentOperation
+                {
+                    TxId = txId,
+                    OrderId = newOrder.OrderId,
+                    UserId = userId,
+                    Amount = orderPrice,
+                    TransactionStatus = TransactionStatus.Held,
+                    Status = OperationStatus.Succeeded,
+
+                };
+                await paymentOperationsDictionary.AddAsync(tx, txId, paymentOperation);
+
+                await tx.CommitAsync();
+
+                return new PaymentResult
+                {
+                    Success = true,
+                    TxId = txId,
+                    OrderId = newOrder.OrderId,
+                    Amount = orderPrice
+                };
+            }
+        }
+
+        public async Task<PaymentResult> ReleaseHoldAsync(Guid txId, string userId)
+        {
+            if(string.IsNullOrWhiteSpace(userId))
+            {
+                throw new ArgumentException("User ID cannot be null or whitespace.", nameof(userId));
+            }
+
+            if(txId == Guid.Empty)
+            {
+                throw new ArgumentException("Transaction ID cannot be empty.", nameof(txId));
+            }
+
+            using (var tx = StateManager.CreateTransaction())
+            {
+                var paymentOperationsDictionary = GetPaymentOperationsDictionaryAsync().Result;
+                var paymentOperationResult = paymentOperationsDictionary.TryGetValueAsync(tx, txId).Result;
+
+                if(!paymentOperationResult.HasValue)
+                {
+                    var payment = new PaymentOperation
+                    {
+                        TxId = txId,
+                        UserId = userId,
+                        TransactionStatus = TransactionStatus.Released,
+                        Status = OperationStatus.Succeeded,
+                        Reason = "Transaction ID does not exist."
+                    };
+
+                    return new PaymentResult
+                    {
+                        Success = false,
+                        Reason = "Transaction ID does not exist."
+                    };
+                }
+
+                var paymentOperation = paymentOperationResult.Value;
+                if(paymentOperation.UserId != userId)
+                {
+                    return new PaymentResult
+                    {
+                        Success = false,
+                        Reason = "User ID does not match the transaction."
+                    };
+                }
+
+                if(paymentOperation.TransactionStatus != TransactionStatus.Held)
+                {
+                    return new PaymentResult
+                    {
+                        Success = false,
+                        Reason = "Transaction is not in held status."
+                    };
+                }
+
+                var accountsDictionary = await GetAccountsDictionaryAsync();
+                var accountResult = await accountsDictionary.TryGetValueAsync(tx, userId, LockMode.Update);
+
+                if(!accountResult.HasValue)
+                {
+                    return new PaymentResult
+                    {
+                        Success = false,
+                        Reason = "User does not exist."
+                    };
+                }
+
+                var userAccount = accountResult.Value;
+
+                // Ako gore obrisem skidanje sa racuna moram i ovo obrisati
+                userAccount.Balance += paymentOperation.Amount;
+                userAccount.HeldAmount -= paymentOperation.Amount;
+
+                await accountsDictionary.SetAsync(tx, userId, userAccount);
+
+                paymentOperation.TransactionStatus = TransactionStatus.Released;
+
+                await paymentOperationsDictionary.SetAsync(tx, txId, paymentOperation);
+
+                await tx.CommitAsync();
+                return new PaymentResult
+                {
+                    Success = true,
+                    TxId = txId,
+                    OrderId = paymentOperation.OrderId,
+                    Amount = paymentOperation.Amount
+                };
+            }
+        }
+
+        public async Task<PaymentResult> ChargeAsync(Guid txId, string userId)
+        {
+            if(string.IsNullOrWhiteSpace(userId))
+            {
+                throw new ArgumentException("User ID cannot be null or whitespace.", nameof(userId));
+            }
+
+            if(txId == Guid.Empty)
+            {
+                throw new ArgumentException("Transaction ID cannot be empty.", nameof(txId));
+            }
+
+            using(var tx = StateManager.CreateTransaction())
+            {
+                var paymentOperationsDictionary = await GetPaymentOperationsDictionaryAsync();
+                var paymentOperationResult = await paymentOperationsDictionary.TryGetValueAsync(tx, txId);
+
+                if(!paymentOperationResult.HasValue)
+                {
+                    return new PaymentResult
+                    {
+                        Success = false,
+                        Reason = "Transaction ID does not exist."
+                    };
+                }
+
+                var paymentOperation = paymentOperationResult.Value;
+
+                if(paymentOperation.UserId != userId)
+                {
+                    return new PaymentResult
+                    {
+                        Success = false,
+                        Reason = "User ID does not match the transaction."
+                    };
+                }
+            }
+        }
+
+
+
+
+
+        private async Task<IReliableDictionary<string, UserAccount>> GetAccountsDictionaryAsync()
+        {
+            return await StateManager.GetOrAddAsync<IReliableDictionary<string, UserAccount>>(AccountsDictionaryName);
+        }
+
+        private async Task<IReliableDictionary<Guid, Order>> GetOrdersDictionaryAsync()
+        {
+            return await StateManager.GetOrAddAsync<IReliableDictionary<Guid, Order>>(OrdersDictionaryName);
+        }
+
+        private async Task<IReliableDictionary<Guid, PaymentOperation>> GetPaymentOperationsDictionaryAsync()
+        {
+            return await StateManager.GetOrAddAsync<IReliableDictionary<Guid, PaymentOperation>>(PaymentOperationsDictionaryName);
+        }
+
+
+    }
+}
