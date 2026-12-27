@@ -344,4 +344,9 @@ C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.
 C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.WebApiService\obj\Debug\net9.0\win-x64\PubTmp\Out\Microsoft.ServiceFabric.ReliableCollection.Interop.dll
 C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.WebApiService\obj\Debug\net9.0\win-x64\PubTmp\Out\Microsoft.ServiceFabric.Data.Interfaces.dll
 C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.WebApiService\obj\Debug\net9.0\win-x64\PubTmp\Out\Microsoft.ServiceFabric.Diagnostics.dll
+C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.WebApiService\obj\Debug\net9.0\win-x64\PubTmp\Out\Microsoft.ServiceFabric.FabricTransport.V2.dll
+C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.WebApiService\obj\Debug\net9.0\win-x64\PubTmp\Out\Microsoft.ServiceFabric.FabricTransport.dll
 C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.WebApiService\obj\Debug\net9.0\win-x64\PubTmp\Out\Microsoft.ServiceFabric.Services.dll
+C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.WebApiService\obj\Debug\net9.0\win-x64\PubTmp\Out\Microsoft.ServiceFabric.Services.Remoting.dll
+C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.WebApiService\obj\Debug\net9.0\win-x64\PubTmp\Out\DroneDeliveryApp.Common.dll
+C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.WebApiService\obj\Debug\net9.0\win-x64\PubTmp\Out\DroneDeliveryApp.Common.pdb

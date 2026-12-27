@@ -9,6 +9,7 @@
     ".NETCoreApp,Version=v9.0/win-x64": {
       "DroneDeliveryApp.OrderService/1.0.0": {
         "dependencies": {
+          "DroneDeliveryApp.Common": "1.0.0",
           "Microsoft.ServiceFabric.Services": "8.8.121",
           "runtimepack.Microsoft.NETCore.App.Runtime.win-x64": "9.0.17"
         },
@@ -821,6 +822,21 @@
           }
         }
       },
+      "Microsoft.ServiceFabric.FabricTransport.Internal/8.8.121": {
+        "dependencies": {
+          "Microsoft.ServiceFabric": "11.8.121"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.ServiceFabric.FabricTransport.V2.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.8.121.1"
+          },
+          "lib/netstandard2.0/Microsoft.ServiceFabric.FabricTransport.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.8.121.1"
+          }
+        }
+      },
       "Microsoft.ServiceFabric.Services/8.8.121": {
         "dependencies": {
           "Microsoft.ServiceFabric.Data": "8.8.121",
@@ -833,7 +849,31 @@
           }
         }
       },
-      "System.Memory/4.5.5": {}
+      "Microsoft.ServiceFabric.Services.Remoting/8.8.121": {
+        "dependencies": {
+          "Microsoft.ServiceFabric.Diagnostics.Internal": "8.8.121",
+          "Microsoft.ServiceFabric.FabricTransport.Internal": "8.8.121",
+          "Microsoft.ServiceFabric.Services": "8.8.121"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.ServiceFabric.Services.Remoting.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "8.1.0.0"
+          }
+        }
+      },
+      "System.Memory/4.5.5": {},
+      "DroneDeliveryApp.Common/1.0.0": {
+        "dependencies": {
+          "Microsoft.ServiceFabric.Services.Remoting": "8.8.121"
+        },
+        "runtime": {
+          "DroneDeliveryApp.Common.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
     }
   },
   "libraries": {
@@ -882,6 +922,13 @@
       "path": "microsoft.servicefabric.diagnostics.internal/8.8.121",
       "hashPath": "microsoft.servicefabric.diagnostics.internal.8.8.121.nupkg.sha512"
     },
+    "Microsoft.ServiceFabric.FabricTransport.Internal/8.8.121": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Mf9SikOCqNXeFhd4pBKubtUflUAyQla/mrKyvHtZd169wM8Dp0e2vnEdNU5ePa2G+Q//DY9LzH08Vp2BGntkkw==",
+      "path": "microsoft.servicefabric.fabrictransport.internal/8.8.121",
+      "hashPath": "microsoft.servicefabric.fabrictransport.internal.8.8.121.nupkg.sha512"
+    },
     "Microsoft.ServiceFabric.Services/8.8.121": {
       "type": "package",
       "serviceable": true,
@@ -889,12 +936,24 @@
       "path": "microsoft.servicefabric.services/8.8.121",
       "hashPath": "microsoft.servicefabric.services.8.8.121.nupkg.sha512"
     },
+    "Microsoft.ServiceFabric.Services.Remoting/8.8.121": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-EGsxKHg4gc6f0O2LWhV5Vm0X2HWQZ1PZawYjO6QBX8Wd01FKqopf8Mf7iZNmSCxwmI72TmZEhKxz7v+ady87fg==",
+      "path": "microsoft.servicefabric.services.remoting/8.8.121",
+      "hashPath": "microsoft.servicefabric.services.remoting.8.8.121.nupkg.sha512"
+    },
     "System.Memory/4.5.5": {
       "type": "package",
       "serviceable": true,
       "sha512": "sha512-XIWiDvKPXaTveaB7HVganDlOCRoj03l+jrwNvcge/t8vhGYKvqV+dMv6G4SAX2NoNmN0wZfVPTAlFwZcZvVOUw==",
       "path": "system.memory/4.5.5",
       "hashPath": "system.memory.4.5.5.nupkg.sha512"
+    },
+    "DroneDeliveryApp.Common/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
     }
   },
   "runtimes": {

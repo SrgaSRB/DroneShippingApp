@@ -15,4 +15,8 @@
     <PackageReference Include="Microsoft.ServiceFabric.Services" Version="8.8.121" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\DroneDeliveryApp.Common\DroneDeliveryApp.Common.csproj" />
+  </ItemGroup>
+
 </Project>

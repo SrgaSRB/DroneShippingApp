@@ -28,7 +28,7 @@ namespace DroneDeliveryApp.Common.Services
         Task<List<Order>> GetAllOrdersAsync();
         Task<List<Order>> GetUserOrdersAsync(string userId);
         Task<OperationResult> SetAssignedDroneAsync(string userId, Guid orderId, Guid droneId);
-        Task<OperationResult> UpdateOrderStatusAsync(string userId, Guid orderId, OrderStatus status, string reason = "");
+        Task<OperationResult> UpdateOrderStatusAsync(string userId, Guid orderId, OrderStatus status, string reason);
 
         Task<PaymentOperation?> GetPaymentOperationAsync(Guid txId);
         Task<List<PaymentOperation>> GetAllPaymentOperationsAsync();

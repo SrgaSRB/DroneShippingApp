@@ -209,3 +209,4 @@ C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.
 C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.AssistantService\obj\Debug\net9.0\win-x64\DroneDeliveryApp.AssistantService.pdb
 C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.AssistantService\obj\Debug\net9.0\win-x64\DroneDeliveryApp.AssistantService.genruntimeconfig.cache
 C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.AssistantService\obj\Debug\net9.0\win-x64\ref\DroneDeliveryApp.AssistantService.dll
+C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.AssistantService\obj\Debug\net9.0\win-x64\DroneDeliveryApp.AssistantService.sourcelink.json

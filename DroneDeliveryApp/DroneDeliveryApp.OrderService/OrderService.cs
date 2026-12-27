@@ -896,7 +896,7 @@ namespace DroneDeliveryApp.OrderService
             }
         }
 
-        public async Task<OperationResult> UpdateOrderStatusAsync(string userId, Guid orderId, OrderStatus status, string reason = "")
+        public async Task<OperationResult> UpdateOrderStatusAsync(string userId, Guid orderId, OrderStatus status, string reason)
         {
             var ordersDictionary = await GetOrdersDictionaryAsync();
 

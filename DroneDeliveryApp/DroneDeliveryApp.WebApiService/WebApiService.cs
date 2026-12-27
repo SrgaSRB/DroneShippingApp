@@ -44,15 +44,15 @@ namespace DroneDeliveryApp.DroneDeliveryApp
                                     .UseContentRoot(Directory.GetCurrentDirectory())
                                     .UseServiceFabricIntegration(listener, ServiceFabricIntegrationOptions.None)
                                     .UseUrls(url);
-                        builder.Services.AddControllers();
+                        var startup = new Startup();
+                        startup.ConfigureServices(builder.Services);
                         builder.Services.AddOpenApi();
                         var app = builder.Build();
                         if (app.Environment.IsDevelopment())
                         {
-                        app.MapOpenApi();
+                            app.MapOpenApi();
                         }
-                        app.UseAuthorization();
-                        app.MapControllers();
+                        startup.Configure(app);
                         
                         return app;
 

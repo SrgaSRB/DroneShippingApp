@@ -209,3 +209,9 @@ C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.
 C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.AirspaceService\obj\Debug\net9.0\win-x64\DroneDeliveryApp.AirspaceService.pdb
 C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.AirspaceService\obj\Debug\net9.0\win-x64\DroneDeliveryApp.AirspaceService.genruntimeconfig.cache
 C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.AirspaceService\obj\Debug\net9.0\win-x64\ref\DroneDeliveryApp.AirspaceService.dll
+C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.AirspaceService\bin\Debug\net9.0\win-x64\Microsoft.ServiceFabric.FabricTransport.V2.dll
+C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.AirspaceService\bin\Debug\net9.0\win-x64\Microsoft.ServiceFabric.FabricTransport.dll
+C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.AirspaceService\bin\Debug\net9.0\win-x64\Microsoft.ServiceFabric.Services.Remoting.dll
+C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.AirspaceService\bin\Debug\net9.0\win-x64\DroneDeliveryApp.Common.dll
+C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.AirspaceService\bin\Debug\net9.0\win-x64\DroneDeliveryApp.Common.pdb
+C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.AirspaceService\obj\Debug\net9.0\win-x64\DroneDeliveryApp.AirspaceService.sourcelink.json

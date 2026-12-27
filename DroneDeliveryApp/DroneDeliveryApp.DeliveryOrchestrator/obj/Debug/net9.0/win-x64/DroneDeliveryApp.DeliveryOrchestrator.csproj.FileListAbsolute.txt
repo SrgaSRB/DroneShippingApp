@@ -209,3 +209,9 @@ C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.
 C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.DeliveryOrchestrator\obj\Debug\net9.0\win-x64\DroneDeliveryApp.DeliveryOrchestrator.pdb
 C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.DeliveryOrchestrator\obj\Debug\net9.0\win-x64\DroneDeliveryApp.DeliveryOrchestrator.genruntimeconfig.cache
 C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.DeliveryOrchestrator\obj\Debug\net9.0\win-x64\ref\DroneDeliveryApp.DeliveryOrchestrator.dll
+C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.DeliveryOrchestrator\bin\Debug\net9.0\win-x64\Microsoft.ServiceFabric.FabricTransport.V2.dll
+C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.DeliveryOrchestrator\bin\Debug\net9.0\win-x64\Microsoft.ServiceFabric.FabricTransport.dll
+C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.DeliveryOrchestrator\bin\Debug\net9.0\win-x64\Microsoft.ServiceFabric.Services.Remoting.dll
+C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.DeliveryOrchestrator\bin\Debug\net9.0\win-x64\DroneDeliveryApp.Common.dll
+C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.DeliveryOrchestrator\bin\Debug\net9.0\win-x64\DroneDeliveryApp.Common.pdb
+C:\Users\SRDJAN\Desktop\Projects\DronShipping\DroneDeliveryApp\DroneDeliveryApp.DeliveryOrchestrator\obj\Debug\net9.0\win-x64\DroneDeliveryApp.DeliveryOrchestrator.sourcelink.json

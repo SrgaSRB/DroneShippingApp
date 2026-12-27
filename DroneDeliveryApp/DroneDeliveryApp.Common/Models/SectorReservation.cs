@@ -6,6 +6,7 @@ using System.Threading.Tasks;
 
 namespace DroneDeliveryApp.Common.Models
 {
+    // Rezervacija sektora za određeni slot, dron i narudžbu
     public class SectorReservation
     {
         public Guid TxId { get; set; }
