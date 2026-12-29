@@ -30,6 +30,6 @@ namespace DroneDeliveryApp.Common.Services
         Task<List<ReservationOperation>> GetAllReservationOperationsAsync();
 
         Task<bool> CheckConsistencyAsync();
-
+        Task<OperationResult> ConfirmSectorEntryAsync(SectorReservation reservation);
     }
 }

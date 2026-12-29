@@ -1,4 +1,5 @@
-﻿using DroneDeliveryApp.Common.Models;
+﻿using DroneDeliveryApp.Common.DTOs;
+using DroneDeliveryApp.Common.Models;
 using DroneDeliveryApp.Common.Models.Enums;
 using DroneDeliveryApp.Common.Models.Help;
 using Microsoft.ServiceFabric.Services.Remoting;
@@ -25,5 +26,7 @@ namespace DroneDeliveryApp.Common.Services
         Task<List<DroneAssignmentOperation>>GetAllAssignmentOperationsAsync();
 
         Task<bool> CheckConsistencyAsync();
+        Task<OperationResult> ScheduleFlightAsync(FlightRequest request);
+        Task<FlightState?> GetFlightStateAsync(Guid orderId,Guid txId);
     }
 }

@@ -25,6 +25,7 @@ namespace DroneDeliveryApp.AirspaceService
     {
         private const string SectorsDictionaryName = "Sectors";
         private const string ReservationOperationsDictionaryName = "ReservationOperations"; // TxId : Attempt : SectorId
+        private const string SectorPassagesDictionaryName = "SectorPassages"; // SectorId : SlotId
 
         private readonly int _slotDurationSeconds;
 
@@ -135,6 +136,11 @@ namespace DroneDeliveryApp.AirspaceService
         private async Task<IReliableDictionary<string, ReservationOperation>> GetReservationOperationsDictionaryAsync()
         {
             return await StateManager.GetOrAddAsync<IReliableDictionary<string, ReservationOperation>>(ReservationOperationsDictionaryName);
+        }
+
+        private async Task<IReliableDictionary<string, SectorPassage>> GetSectorPassagesDictionaryAsync()
+        {
+            return await StateManager.GetOrAddAsync<IReliableDictionary<string, SectorPassage>>(SectorPassagesDictionaryName);
         }
 
         public async Task<SectorState> GetSectorAsync(int sectorId)
@@ -598,5 +604,106 @@ namespace DroneDeliveryApp.AirspaceService
             return !sectorState.Reservations.ContainsKey(slot) &&
                 !sectorState.Closures.Any(c => c.FromSlot <= slot && slot <= c.ToSlot);
         }
+
+
+        public async Task<OperationResult> ConfirmSectorEntryAsync(SectorReservation reservation)
+        {
+            var validationError = ValidateReservation(reservation);
+
+            if (validationError != null)
+                return new OperationResult { Success = false, Reason = validationError };
+
+            var sectors = await GetSectorsDictionaryAsync();
+            var passages = await GetSectorPassagesDictionaryAsync();
+
+            string key = $"{reservation.SectorId}:{reservation.Slot}";
+
+            using (var tx = StateManager.CreateTransaction())
+            {
+                // Sektor je zakljucan i tokom provere i tokom potvrde ulaska.
+                var sectorResult = await sectors.TryGetValueAsync(tx, reservation.SectorId, LockMode.Update);
+
+                var existing = await passages.TryGetValueAsync(tx, key, LockMode.Update);
+
+                // Ponovljeni poziv posle failover-a moze stici i posle isteka slota.
+                if (existing.HasValue)
+                {
+                    bool same = IsSameReservation(existing.Value.Reservation, reservation);
+
+                    return new OperationResult
+                    {
+                        Success = same,
+                        Reason = same ? "Sector entry already confirmed." : "Conflicting sector entry."
+                    };
+                }
+
+                if (!sectorResult.HasValue ||
+                    !sectorResult.Value.Reservations.TryGetValue(reservation.Slot, out var active) ||
+                    !IsSameReservation(active, reservation))
+                {
+                    return new OperationResult { Success = false, Reason = "Reservation not found." };
+                }
+
+                var sector = sectorResult.Value;
+
+                if (sector.Closures.Any(c => c.FromSlot <= reservation.Slot &&
+                                             reservation.Slot <= c.ToSlot))
+                {
+                    return new OperationResult
+                    {
+                        Success = false,
+                        Reason = "Storm: sector is closed."
+                    };
+                }
+
+                var now = DateTime.UtcNow;
+                long currentSlot = new DateTimeOffset(now).ToUnixTimeSeconds() /
+                                   (long)_slotDurationSeconds;
+
+                if (currentSlot != reservation.Slot)
+                {
+                    return new OperationResult { Success = false, Reason = "Sector slot missed." };
+                }
+
+                await passages.AddAsync(tx, key, new SectorPassage
+                {
+                    Reservation = reservation.Copy(),
+                    EnteredAtUtc = now
+                });
+
+                await tx.CommitAsync();
+
+                return new OperationResult { Success = true, Reason = "Sector entry confirmed." };
+            }
+        }
+
+        // Istorija prolazaka na trenutnoj particiji, korisna za invariant checker.
+        public async Task<List<SectorPassage>> GetAllSectorPassagesAsync()
+        {
+            var passages = await GetSectorPassagesDictionaryAsync();
+            var result = new List<SectorPassage>();
+
+            using (var tx = StateManager.CreateTransaction())
+            {
+                var enumerable = await passages.CreateEnumerableAsync(tx);
+
+                using (var enumerator = enumerable.GetAsyncEnumerator())
+                {
+                    while (await enumerator.MoveNextAsync(CancellationToken.None))
+                    {
+                        var current = enumerator.Current.Value;
+
+                        result.Add(new SectorPassage
+                        {
+                            Reservation = current.Reservation.Copy(),
+                            EnteredAtUtc = current.EnteredAtUtc
+                        });
+                    }
+                }
+            }
+
+            return result;
+        }
+
     }
 }

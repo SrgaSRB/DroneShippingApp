@@ -26,6 +26,14 @@ namespace DroneDeliveryApp.Common.Helpers
             );
         }
 
+        public static IAirspaceService GetAirspaceServiceProxy(int sectorId)
+        {
+            return ServiceProxy.Create<IAirspaceService>(
+                ServiceUriHelper.AirspaceService,
+                PartitionKeyHelper.GetSectorPartitionKey(sectorId)
+            );
+        }
+
 
     }
 }

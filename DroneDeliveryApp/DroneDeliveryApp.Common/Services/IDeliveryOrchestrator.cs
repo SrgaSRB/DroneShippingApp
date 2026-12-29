@@ -1,4 +1,5 @@
 ﻿using DroneDeliveryApp.Common.Models;
+using DroneDeliveryApp.Common.Models.Enums;
 using DroneDeliveryApp.Common.Models.Help;
 using Microsoft.ServiceFabric.Services.Remoting;
 using System;
@@ -13,5 +14,6 @@ namespace DroneDeliveryApp.Common.Services
     {
         Task<StartOrderResult> StartOrderAsync(Guid orderId, string userId, string idempotencyKey, Coordinate destination);
         Task<OrderSubmission?> GetOrderSubmissionAsync(Guid orderId, string userId);
+        Task<OrchestrationState?> GetOrchestrationStateAsync(Guid orderId, string userId);
     }
 }
